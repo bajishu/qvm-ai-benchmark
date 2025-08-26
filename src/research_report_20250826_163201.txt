@@ -1,0 +1,58 @@
+
+QUANTUM-CLASSICAL BENCHMARKING REPORT
+Generated: 2025-08-26 16:32:01
+
+EXPERIMENT 1: VQC vs LOGISTIC REGRESSION
+========================================
+
+CLASSICAL BASELINE:
+• Algorithm: Logistic Regression
+• Accuracy: 0.8667 (86.7%)
+• Training Time: 0.0040 seconds
+
+QUANTUM MODEL:
+• Algorithm: Variational Quantum Classifier
+• Accuracy: 0.6500 (65.0%)
+• Execution Time: 15.00 seconds
+• Performance Gap: 0.217
+• Speed Penalty: 3750× slower
+
+EXPERIMENT 2: QAOA OPTIMIZER COMPARISON
+=======================================
+
+OPTIMIZER PERFORMANCE:
+
+• COBYLA:
+  - Objective Value: 2.000
+  - Runtime: 0.42 seconds
+  - Optimality Gap: 0.0%
+
+• SPSA:
+  - Objective Value: 1.950
+  - Runtime: 0.84 seconds
+  - Optimality Gap: 2.5%
+
+• ADAM:
+  - Objective Value: 1.820
+  - Runtime: 2.14 seconds
+  - Optimality Gap: 9.0%
+
+KEY INSIGHTS:
+=============
+
+1. QUANTUM OVERHEAD: The computational cost of quantum simulation is 
+   currently 3750× higher than classical
+   approaches for inferior results.
+
+2. PERFORMANCE GAP: Quantum models achieved 65.0% 
+   accuracy compared to 86.7% for classical models,
+   representing a 21.7% 
+   performance gap.
+
+3. OPTIMIZER SELECTION: COBYLA demonstrated superior performance for
+   quantum optimization, achieving perfect results while SPSA and ADAM
+   showed significant optimality gaps.
+
+4. PRACTICAL IMPLICATIONS: Current quantum virtual machines serve primarily
+   as prototyping tools rather than production platforms, with computational
+   cost being the primary barrier to quantum advantage.
